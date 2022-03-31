@@ -12,7 +12,7 @@
     1. `source venv/bin/activate`
 
 3.  Install **Django Library**:
-    1.  `pip install django pillow django-allauth gunicorn`
+    1.  `pip install django django-allauth gunicorn`
     2.  `pip freeze > requirements.txt`
 
 4. Create **Django Base Project**: Name = **config**
