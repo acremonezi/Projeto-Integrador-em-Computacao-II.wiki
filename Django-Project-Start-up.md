@@ -1,4 +1,4 @@
-# 01 - Django Project Start up
+# 01 - Django Project Start-up
 
 0. Clone github repository, create the following directories to organize the project:
     1. **django_project** - For Django project folder.
