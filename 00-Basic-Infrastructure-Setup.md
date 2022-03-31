@@ -7,21 +7,23 @@
    2. Install Docker Compose: https://docs.docker.com/compose/install/
 
 
-# 02 -  **Clone this Git repository**
+# 02 -  **Git Basics**
+
+02.1. **Clone this Git repository**
 
     `git clone https://github.com/acremonezi/Projeto-Integrador-em-Computacao-II` 
 
 
-# 02 -  **Docker Basics**
+# 03 -  **Docker Basics**
 
-02.1. **Startup the containers by running the command bellow:** 
+03.1. **Startup the containers by running the command bellow:** 
 
    `docker-compose up -d`
 
-02.2.  **Examples of others Docker Compose commands:**
+03.2.  **Examples of others Docker Compose commands:**
 
    1. To see the containers status:  `docker-coompose ps`
    2. To stop the containers:  `docker-compose stop`
    3. To list other commands available:  `docker-compose --help`
 
-02.3.  **Enjoy it and have fun!**
+03.3.  **Enjoy it and have fun!**
