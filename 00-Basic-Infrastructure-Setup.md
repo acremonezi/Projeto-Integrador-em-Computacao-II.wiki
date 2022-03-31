@@ -22,9 +22,10 @@
 1. `git config --global core.editor "code --wait"`
 2. `git config --global -e` e adicionar a linha de código abaixo
 3. ```[diff]
-    tool = default-difftool
-[difftool "default-difftool"]
-    cmd = code --wait --diff $LOCAL $REMOTE```
+      tool = default-difftool
+      [difftool "default-difftool"]
+       cmd = code --wait --diff $LOCAL $REMOTE
+   ```
 
 02.1. **Clone this Git repository**
 
