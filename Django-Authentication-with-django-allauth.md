@@ -7,7 +7,7 @@
     3. Copy Templates
         1. Copy the directories `account`, `openid` and `socialaccount` from `./venv/lib64/python3.9/site-packages/allauth/templates/` to `./templates/`
 
-# 01.1 - SendGrid Setup with django-sendgrid-v5
+# 02 - SendGrid Setup with django-sendgrid-v5
 
 1. Edit **./config/Settings.py**
     1. Follow Steps here: https://pypi.org/project/django-sendgrid-v5/
