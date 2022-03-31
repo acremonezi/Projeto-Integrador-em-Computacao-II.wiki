@@ -29,7 +29,7 @@
 
 ------------------------
 
-# 03 - Create **DB**:
+# 03 - Create **DB**
 1. During development we will use **SQLite3** and after finish it, we will migrate it to **MySQL**.
     1. `python3 manage.py makemigrations`
     2. `python3 manage.py migrate`
@@ -38,7 +38,7 @@
 ------------------------------
 
 
-# 04 - Crate SuperUser:
+# 04 - Crate SuperUser
 1. Run the following command (do not forget to remain inside the venv)
     1. `python3 manage.py createsuperuser`
 
@@ -46,7 +46,7 @@
 ------------------------------
 
 
-# 05 - Run Development Server:
+# 05 - Run Development Server
 1. Run the following command (do not forget to remain inside the venv)
     1. `python3 manage.py runserver`
 
