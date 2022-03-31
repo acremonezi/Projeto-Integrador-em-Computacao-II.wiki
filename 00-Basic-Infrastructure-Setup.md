@@ -11,7 +11,7 @@
 
 02.1. **Clone this Git repository**
 
-    `git clone https://github.com/acremonezi/Projeto-Integrador-em-Computacao-II` 
+    `git clone https://github.com/acremonezi/Projeto-Integrador-em-Computacao-II`
 
 
 # 03 -  **Docker Basics**
