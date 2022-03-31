@@ -14,6 +14,12 @@
 1. Fedora Linux: `sudo dnf install git`
 2. Ubuntu Linux: `sudo apt install git`
 
+02.1. **Git Setup**
+`git config --global user.name **YOURNAME**`
+`git config --global user.email "YOUR GITHUB EMAIL"`
+
+
+
 02.1. **Clone this Git repository**
 
 `git clone https://github.com/acremonezi/Projeto-Integrador-em-Computacao-II`
