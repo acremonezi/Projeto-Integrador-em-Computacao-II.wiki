@@ -12,17 +12,16 @@
 
 01.2 **Docker Basics**
 
-03.1. **Startup the containers by running the command bellow:** 
+01.3. **Startup the containers by running the command bellow:** 
 
    `docker-compose up -d`
 
-03.2.  **Examples of others Docker Compose commands:**
+01.4.  **Examples of others Docker Compose commands:**
 
    1. To see the containers status:  `docker-coompose ps`
    2. To stop the containers:  `docker-compose stop`
    3. To list other commands available:  `docker-compose --help`
 
-03.3.  **Enjoy it and have fun!**
 
 
 # 02 -  **Git Basics**
