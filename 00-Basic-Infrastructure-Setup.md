@@ -11,8 +11,8 @@
 
 02.1. **Git Install**
 
-    1. Fedora Linux: sudo dnf install git
-    2. Ubuntu Linux: sudo apt install git
+1. Fedora Linux: sudo dnf install git
+2. Ubuntu Linux: sudo apt install git
 
 02.1. **Clone this Git repository**
 
