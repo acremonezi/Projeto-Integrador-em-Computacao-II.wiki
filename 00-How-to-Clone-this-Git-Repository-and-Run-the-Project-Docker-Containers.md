@@ -1,4 +1,4 @@
-#1. **Install Docker Infrastructure (If you do not already have it installed):**
+#01. **Install Docker Infrastructure (If you do not already have it installed):**
 
    1. Install Docker: https://docs.docker.com/engine/install/
       1. **Quick Links:**
