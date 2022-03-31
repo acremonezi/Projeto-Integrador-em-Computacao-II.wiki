@@ -1,4 +1,4 @@
-# 01 - **Install Docker Infrastructure:**
+# 01 - **Install Docker Infrastructure**
 
    1. Install Docker: https://docs.docker.com/engine/install/
       1. **Quick Links:**
@@ -7,7 +7,7 @@
    2. Install Docker Compose: https://docs.docker.com/compose/install/
 
 
-# 02 -  **Clone this Git repository into your machine by running the command bellow:**
+# 02 -  **Clone this Git repository**
 
     `git clone https://github.com/acremonezi/Projeto-Integrador-em-Computacao-II` 
 
