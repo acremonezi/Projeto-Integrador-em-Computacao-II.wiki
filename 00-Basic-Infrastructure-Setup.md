@@ -9,9 +9,18 @@
 
 # 02 -  **Git Basics**
 
+02.1. **Git Install**
+
+    1. Fedora Linux: sudo dnf install git
+    2. Ubuntu Linux: sudo apt install git
+
 02.1. **Clone this Git repository**
 
     `git clone https://github.com/acremonezi/Projeto-Integrador-em-Computacao-II`
+
+02.2.  **Examples of others Git commands:**
+
+   1. To see the containers status:  `docker-coompose ps`
 
 
 # 03 -  **Docker Basics**
