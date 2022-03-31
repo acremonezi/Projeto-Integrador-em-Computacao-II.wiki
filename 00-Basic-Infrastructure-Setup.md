@@ -10,13 +10,12 @@
    2. Install Docker Compose: https://docs.docker.com/compose/install/
 
 
-01.2 **Docker Basics**
 
-01.3. **Startup the containers by running the command bellow:** 
+01.2. **Startup the containers by running the command bellow:** 
 
    `docker-compose up -d`
 
-01.4.  **Examples of others Docker Compose commands:**
+01.3.  **Examples of others Docker Compose commands:**
 
    1. To see the containers status:  `docker-coompose ps`
    2. To stop the containers:  `docker-compose stop`
