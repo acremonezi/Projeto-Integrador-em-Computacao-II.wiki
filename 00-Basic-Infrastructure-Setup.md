@@ -15,8 +15,8 @@
 2. Ubuntu Linux: `sudo apt install git`
 
 02.1. **Git Setup**
-`git config --global user.name YOURNAME`
-`git config --global user.email "YOUR GITHUB EMAIL"`
+1. `git config --global user.name YOURNAME`
+2. `git config --global user.email "YOUR GITHUB EMAIL"`
 
 
 
