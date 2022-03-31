@@ -1,5 +1,10 @@
 # 01 - Django Project Start up
 
+0. Clone github repository, create the following directories to organize the project:
+    1. **django_project** - For Django project folder.
+    2. **devops** - For docker deployment.
+    3. **...**
+
 1. Create **Virtual Environment**
     1. `python3 -m venv venv`
 
