@@ -9,7 +9,7 @@
 
 2. **Clone this Git repository into your machine by running the command bellow:**
 
-    `git clone https://github.com/acremonezi/Projeto-Integrador-em-Computacao-I` 
+    `git clone https://github.com/acremonezi/Projeto-Integrador-em-Computacao-II` 
 
 3. **Startup the containers by running the command bellow:** 
 
