@@ -34,7 +34,9 @@
 
 02.2.  **Examples of others Git commands:**
 
-   1. To see the containers status:  `docker-coompose ps`
+   1. Add files to stage area:  `git add .`
+   2. Commit:  `git commit -m "descrição do commit"`
+   3. Push changes to your-branch: `git push origin your-branch`
 
 
 # 03 -  **Docker Basics**
