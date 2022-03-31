@@ -1,10 +1,28 @@
-# 01 - **Install Docker Infrastructure**
+# 01 - **Docker Basics**
+
+
+01.1 **Docker Install**
 
    1. Install Docker: https://docs.docker.com/engine/install/
       1. **Quick Links:**
          1. Fedora Linux: https://docs.docker.com/engine/install/fedora/
          2. Ubuntu Linux: https://docs.docker.com/engine/install/ubuntu/
    2. Install Docker Compose: https://docs.docker.com/compose/install/
+
+
+01.2 **Docker Basics**
+
+03.1. **Startup the containers by running the command bellow:** 
+
+   `docker-compose up -d`
+
+03.2.  **Examples of others Docker Compose commands:**
+
+   1. To see the containers status:  `docker-coompose ps`
+   2. To stop the containers:  `docker-compose stop`
+   3. To list other commands available:  `docker-compose --help`
+
+03.3.  **Enjoy it and have fun!**
 
 
 # 02 -  **Git Basics**
@@ -39,16 +57,3 @@
    3. Push changes to your-branch: `git push origin your-branch`
 
 
-# 03 -  **Docker Basics**
-
-03.1. **Startup the containers by running the command bellow:** 
-
-   `docker-compose up -d`
-
-03.2.  **Examples of others Docker Compose commands:**
-
-   1. To see the containers status:  `docker-coompose ps`
-   2. To stop the containers:  `docker-compose stop`
-   3. To list other commands available:  `docker-compose --help`
-
-03.3.  **Enjoy it and have fun!**
