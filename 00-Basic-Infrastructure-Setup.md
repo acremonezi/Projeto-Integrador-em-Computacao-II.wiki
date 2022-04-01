@@ -59,3 +59,4 @@
 
 1. To check if its alreary exist: `ls -al ~/.ssh`
 2. To generate it: `ssh-keygen -t rsa -b 4096 -C "YOUR GITHUB EMAIL"`
+3. To see your SSH Publick Key: `cat ~/.ssh/id_rsa.pub`
