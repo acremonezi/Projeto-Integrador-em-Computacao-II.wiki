@@ -55,3 +55,7 @@
    3. Push changes to your-branch: `git push origin your-branch`
 
 
+# 02 -  **SSH Key**
+
+1. To check if its alreary exist: `ls -al ~/.ssh`
+2. To generate it: `ssh-keygen -t rsa -b 4096 -C "YOUR GITHUB EMAIL"`
