@@ -25,6 +25,14 @@
     5. Add on TEMPLATES = `'DIRS': [os.path.join(BASE_DIR, 'templates')],`
     6. Create directory: `./templates`
     7. `ALLOWED_HOSTS = ['*']`
+    8. ```
+       STATICFILES_DIRS = (os.path.join(BASE_DIR, 'templates/static'),)
+       STATIC_ROOT = os.path.join('static')
+
+       MEDIA_ROOT = os.path.join(BASE_DIR,'media')
+       MEDIA_URL = '/media/'
+       ```
+
 
 
 ------------------------
