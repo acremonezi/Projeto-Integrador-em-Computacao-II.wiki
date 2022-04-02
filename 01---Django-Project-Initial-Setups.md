@@ -25,7 +25,8 @@
     5. Add on TEMPLATES = `'DIRS': [os.path.join(BASE_DIR, 'templates')],`
     6. Create directory: `./templates`
     7. `ALLOWED_HOSTS = ['*']`
-    8. ```
+    8. `CSRF_TRUSTED_ORIGINS = ['https://bee.espertamente.com.br','http://bee.espertamente.com.br','http://localhost','http://127.0.0.1','http://localhost:8080','http://127.0.0.1:8080']`
+    9. ```
        STATICFILES_DIRS = (os.path.join(BASE_DIR, 'templates/static'),)
        STATIC_ROOT = os.path.join('static')
        ```
