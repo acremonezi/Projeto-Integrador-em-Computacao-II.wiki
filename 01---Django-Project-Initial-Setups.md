@@ -57,8 +57,9 @@
 
 # 05 - Setup MySQL
 1. Run the following command (do not forget to remain inside the venv)
-    1. `pip install mysqlclient`
-    2. ```
+    1. Before, for Ubuntu, You may need to install the Python 3 and MySQL development headers and libraries like so: `sudo apt-get install python3-dev default-libmysqlclient-dev build-essential`
+    2. `pip install mysqlclient`
+    3. ```
        DATABASES = {
            'default': {
                'ENGINE': 'django.db.backends.mysql',
