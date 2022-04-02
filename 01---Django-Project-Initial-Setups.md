@@ -64,7 +64,7 @@
                'ENGINE': 'django.db.backends.mysql',
                'NAME': 'django_project',
                'USER': 'django_project',
-               'PASSWORD': 'LWCKDI37FmFNTJMbDfRZAZV8hrcOEiP51trucNy7',
+               'PASSWORD': 'PASSWORD',
                'HOST': 'mysql',
                'PORT': '3306',
            }
