@@ -12,7 +12,7 @@
     1. `source venv/bin/activate`
 
 3.  Install **Django Library**:
-    1.  `pip install django django-allauth gunicorn mysqlclient`
+    1.  `pip install django django-allauth gunicorn mysqlclient django-environ`
     2.  `pip freeze > requirements.txt`
 
 4. Create **Django Base Project**: Name = **config**
