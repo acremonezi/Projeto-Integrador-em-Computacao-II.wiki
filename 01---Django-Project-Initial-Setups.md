@@ -67,7 +67,7 @@
                'NAME': 'django_project',
                'USER': 'django_project',
                'PASSWORD': 'PASSWORD',
-               'HOST': 'mysql',
+               'HOST': '127.0.0.1',
                'PORT': '3306',
            }
        }
