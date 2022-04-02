@@ -13,13 +13,16 @@
 
 01.2. **Startup the containers by running the command bellow:** 
 
-   `docker-compose up -d`
+   1. Startup the containers: `docker-compose up -d`
+   2. Startup and Recreate the containers: `docker-compose up -d --force-recreate`
 
 01.3.  **Examples of others Docker Compose commands:**
 
    1. To see the containers status:  `docker-coompose ps`
    2. To stop the containers:  `docker-compose stop`
    3. To list other commands available:  `docker-compose --help`
+   4. Clean/Reset everything: 'sudo docker system prune -a'
+   5. Build the images: 'docker-compose build'
 
 
 
