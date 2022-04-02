@@ -21,8 +21,8 @@
    1. To see the containers status:  `docker-coompose ps`
    2. To stop the containers:  `docker-compose stop`
    3. To list other commands available:  `docker-compose --help`
-   4. Clean/Reset everything: 'sudo docker system prune -a'
-   5. Build the images: 'docker-compose build'
+   4. Clean/Reset everything: `sudo docker system prune -a`
+   5. Build the images: `docker-compose build`
 
 
 
