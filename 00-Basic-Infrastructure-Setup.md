@@ -15,6 +15,7 @@
 
    1. Startup the containers: `docker-compose up -d`
    2. Startup and Recreate the containers: `docker-compose up -d --force-recreate`
+   3. Run only MySQL container: `docker-compose -f docker-compose-mysql.yml up -d`
 
 01.3.  **Examples of others Docker Compose commands:**
 
