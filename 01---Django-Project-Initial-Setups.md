@@ -30,8 +30,6 @@
        STATIC_ROOT = os.path.join('static')
        ```
 
-
-
 ------------------------
 
 # 03 - Create **DB**
@@ -54,4 +52,24 @@
 # 05 - Run Development Server
 1. Run the following command (do not forget to remain inside the venv)
     1. `python3 manage.py runserver`
+
+------------------------------
+
+# 05 - Setup MySQL
+1. Run the following command (do not forget to remain inside the venv)
+    1. `pip install mysqlclient`
+    2. ```
+       DATABASES = {
+           'default': {
+               'ENGINE': 'django.db.backends.mysql',
+               'NAME': 'django_project',
+               'USER': 'django_project',
+               'PASSWORD': 'LWCKDI37FmFNTJMbDfRZAZV8hrcOEiP51trucNy7',
+               'HOST': 'mysql',
+               'PORT': '3306',
+           }
+       }
+       ```
+
+
 
